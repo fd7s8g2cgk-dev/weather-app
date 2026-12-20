@@ -39,7 +39,13 @@
 
     <div class="weather-card">
 
-        <h2 id="cityName">Москва</h2>
+        <button id="backButton" onclick="showCurrentWeather()">
+    ← Текущая погода
+</button>
+
+<h2 id="cityName">Москва</h2>
+
+<p id="selectedDate"></p>
 
         <div class="weather-icon" id="weatherIcon">
             🌤️
@@ -58,13 +64,13 @@
             <div class="info-block">
                 <span>💧</span>
                 <h3 id="humidity">--%</h3>
-                <p>Влажность</p>
+                <p id="humidityLabel">Влажность</p>
             </div>
 
             <div class="info-block">
                 <span>💨</span>
                 <h3 id="wind">-- км/ч</h3>
-                <p>Ветер</p>
+                <p id="windLabel">Ветер</p>
             </div>
 
             <div class="info-block">
