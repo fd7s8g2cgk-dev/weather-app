@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        160deg,
+        #0f172a,
+        #1e3a8a,
+        #2563eb
+    );
+
+    color: white;
+    min-height: 100vh;
+}
+
+.app {
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+    padding: 25px 18px;
+}
+
+/* Шапка */
+
+header {
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+header p {
+    margin-top: 8px;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* Поиск */
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+
+    border: none;
+    border-radius: 14px;
+
+    background: rgba(255,255,255,0.15);
+    color: white;
+
+    outline: none;
+    font-size: 15px;
+}
+
+.search-box input::placeholder {
+    color: #cbd5e1;
+}
+
+.search-box button {
+    width: 55px;
+
+    border: none;
+    border-radius: 14px;
+
+    background: #38bdf8;
+    color: white;
+
+    font-size: 22px;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.search-box button:hover {
+    background: #0ea5e9;
+}
+
+.search-box button:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+#status {
+    min-height: 20px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Главная карточка */
+
+.weather-card {
+    background: rgba(255,255,255,0.12);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius: 28px;
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.weather-card h2 {
+    font-size: 23px;
+}
+
+.weather-icon {
+    font-size: 85px;
+    margin: 25px 0;
+}
+
+.temperature {
+    font-size: 75px;
+    font-weight: bold;
+}
+
+.description {
+    font-size: 18px;
+    color: #dbeafe;
+    margin-top: 10px;
+}
+
+/* Информация */
+
+.weather-info {
+    display: flex;
+    justify-content: space-around;
+    gap: 8px;
+
+    margin-top: 35px;
+    padding-top: 25px;
+
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.info-block {
+    flex: 1;
+    min-width: 0;
+}
+
+.info-block span {
+    font-size: 25px;
+}
+
+.info-block h3 {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.info-block p {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+/* Прогноз */
+
+.forecast-title {
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+.forecast {
+    display: flex;
+    gap: 10px;
+
+    overflow-x: auto;
+    padding-bottom: 15px;
+
+    scrollbar-width: thin;
+}
+
+.forecast-day {
+    min-width: 84px;
+
+    background: rgba(255,255,255,0.12);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    padding: 18px 10px;
+
+    border-radius: 18px;
+
+    text-align: center;
+}
+
+.forecast-day p {
+    font-size: 14px;
+}
+
+.forecast-day span {
+    display: block;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.forecast-day h4 {
+    font-size: 19px;
+}
+
+.forecast-day small {
+    color: #cbd5e1;
+}
+
+/* Подвал */
+
+footer {
+    margin-top: 35px;
+    text-align: center;
+
+    color: #cbd5e1;
+    font-size: 12px;
+}
+
+/* Телефоны */
+
+@media (max-width: 380px) {
+
+    .temperature {
+        font-size: 60px;
+    }
+
+    .weather-icon {
+        font-size: 65px;
+    }
+
+    .app {
+        padding: 18px 12px;
+    }
+}

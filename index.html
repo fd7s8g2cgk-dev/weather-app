@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Mini App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+
+<body>
+
+<div class="app">
+
+    <header>
+        <div class="logo">☁️ Weather App</div>
+        <p>Твой персональный прогноз погоды</p>
+    </header>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="cityInput"
+            placeholder="Введите населённый пункт"
+            maxlength="100"
+        >
+
+        <button onclick="getWeather()">
+            🔍
+        </button>
+    </div>
+
+    <p id="status" role="status" aria-live="polite"></p>
+
+    <div class="weather-card">
+
+        <h2 id="cityName">Москва</h2>
+
+        <div class="weather-icon" id="weatherIcon">
+            🌤️
+        </div>
+
+        <div class="temperature" id="temperature">
+            --°
+        </div>
+
+        <div class="description" id="description">
+            Загрузка погоды...
+        </div>
+
+        <div class="weather-info">
+
+            <div class="info-block">
+                <span>💧</span>
+                <h3 id="humidity">--%</h3>
+                <p>Влажность</p>
+            </div>
+
+            <div class="info-block">
+                <span>💨</span>
+                <h3 id="wind">-- км/ч</h3>
+                <p>Ветер</p>
+            </div>
+
+            <div class="info-block">
+                <span>🌡️</span>
+                <h3 id="feels">--°</h3>
+                <p>Ощущается</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <h2 class="forecast-title">📅 Прогноз на 7 дней</h2>
+
+    <div class="forecast" id="forecast">
+        Загрузка прогноза...
+    </div>
+
+    <footer>
+        Данные о погоде: Open-Meteo
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
